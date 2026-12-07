@@ -10,7 +10,7 @@ import { NavContextMenuPatchCallback } from "@api/ContextMenu";
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { IconComponent, OptionType } from "@utils/types";
 import { Message, RenderModalProps, User } from "@vencord/discord-types";
-import { Button, createRoot, Menu, MessageStore, Modal, moment, openModal, React, SelectedChannelStore, showToast, Switch, TextArea, TextInput, UserStore, UserUtils } from "@webpack/common";
+import { createRoot, Menu, MessageStore, Modal, moment, openModal, React, SelectedChannelStore, showToast, , TextArea, TextInput, UserStore, UserUtils } from "@webpack/common";
 
 /**
  * A fake message is just like a real Discord message, except:
